@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 132" role="img" aria-labelledby="title desc">
+  <title id="title">Bhanja Photography</title>
+  <desc id="desc">Bhanja Photography wordmark with a camera and lens symbol</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M326 29h36l13 19h68c17 0 28 10 28 27v27c0 17-11 27-28 27H317c-17 0-28-10-28-27V57c0-17 9-28 25-28h12Z" stroke="#f4efe7" stroke-width="5"/>
+    <circle cx="381" cy="83" r="37" stroke="#b79562" stroke-width="7"/>
+    <circle cx="381" cy="83" r="24" stroke="#f4efe7" stroke-width="3" opacity=".92"/>
+    <path d="M343 78c5-16 19-28 36-31" stroke="#b79562" stroke-width="4"/>
+    <path d="M24 112c66-10 126-8 185 5 44 10 85 11 123 4" stroke="#b79562" stroke-width="3"/>
+    <path d="M27 116c62 1 119 5 174 13 46 7 91 5 132-3" stroke="#f4efe7" stroke-width="1.6" opacity=".8"/>
+  </g>
+  <g fill="#b79562">
+    <path d="M302 7c1 13 7 20 20 21-13 1-19 8-20 21-1-13-7-20-20-21 13-1 19-8 20-21Z"/>
+    <path d="M330 17c.6 7 4 10 11 11-7 .6-10 4-11 11-.6-7-4-10-11-11 7-.6 10-4 11-11Z" opacity=".85"/>
+    <path d="M316 43c.7 9 5 13 14 14-9 .7-13 5-14 14-.7-9-5-13-14-14 9-.7 13-5 14-14Z"/>
+  </g>
+  <text x="16" y="79" fill="#f4efe7" font-family="Georgia, 'Times New Roman', serif" font-size="59" font-weight="700" letter-spacing="1">BHANJA</text>
+  <text x="20" y="103" fill="#b79562" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" letter-spacing="7.4">PHOTOGRAPHY</text>
+</svg>
